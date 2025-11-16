@@ -1,16 +1,16 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: black;
+    background-color: lightgreen;
 }
 
  #main{
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 500px;
+    height: 800px;
  }  
 
- #marks_calc{
+ #marks{
     border: 2px solid white;
     border-radius: 15px;
     display: flex;
@@ -68,7 +68,7 @@ body {
 #show {
     padding: 8px 15px;
     font-size: 16px;
-    background-color: rgba(254, 254, 254, 0.144);
+    background-color:lightskyblue;
     color: white;
     border: none;
     border-radius: 5px;
@@ -80,7 +80,7 @@ body {
 }
    
 #show:hover {
-    background-color: #ffffff58;
+    background-color:darkgrey;
     transition: all 0.4s ease;
 }
    

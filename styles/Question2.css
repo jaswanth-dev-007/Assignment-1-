@@ -1,9 +1,3 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
- }
-
  body {
         font-family: 'Courier New', monospace;
         background-size: cover;
@@ -11,61 +5,51 @@
         background-attachment: fixed;
         background-repeat: no-repeat;
         margin-top: 150px;
-        display: flex;
+        /* display: flex;
         justify-content: center;
-        align-items: center;
-        position: relative;
+        align-items: center; */
 }
 
-#main {
-        background-color: rgba(149, 77, 77, 0.85);
-        border: 2px solid rgba(227, 88, 88, 0.5);
+#home {
+        background-color: lightpink;
+        border: 2px solid li;
         border-radius: 12px;
         padding: 40px;
-        position: relative;
 }
 
 #number{
-        padding: 10px 15px;
         border-radius: 10px;
-        background-color: #974139;
-        color: #d9dd0c;
+        background-color: lightsalmon;
+        color: lightcyan;
         font-size: 25px;
-        font-family: "Frijole", system-ui;
         font-weight: 400;
         font-style: normal;
 }
 
 h2 {
     text-align: center;
-    color: #d9dd0c;
+    color: lightgray;
     margin-bottom: 30px;
     font-size: 28px;
     letter-spacing: 2px;
-    font-family: "Kablammo", system-ui;
     font-weight: 400;
-    font-style: normal;
 }
 
 #show{
     padding: 15px 30px;
     margin-left: 15px;
-    font-family: "Henny Penny", system-ui;
     font-weight: 400;
-    font-style: normal;
 }
 
 #show{
         padding: 12px 30px;
         font-size: 18px;
-        background-color: #383838;
-        color: #e0e0e0;
+        background-color: lightgoldenrodyellow;
+        color:lightgrey;
         border: 2px solid rgba(100, 100, 100, 0.5);
         border-radius: 6px;
         cursor: pointer;
-        font-family: "Henny Penny", system-ui;
         font-weight: 400;
-        font-style: normal;
 }
 
 #show:hover {
@@ -76,16 +60,14 @@ h2 {
 #result {
         margin-top: 20px;
         padding: 20px;
-        background: rgb(114, 48, 48);
+        background: lightsalmon;
         border-radius: 8px;
-        border: 1px solid rgba(157, 18, 18, 0.619);
-        color: #1ddd0c;
+        border: 1px solid transparent;
+        color: lightcyan;
         font-weight: bold;
         min-width: 375px;
         min-height: 250px;
         margin-left: 20px;
-        font-family: "Spicy Rice", serif;
         font-weight: 400;
-        font-style: normal;
 }
      
